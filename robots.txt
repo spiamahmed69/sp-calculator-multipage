@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sp-calc-bd.netlify.app/sitemap.xml
